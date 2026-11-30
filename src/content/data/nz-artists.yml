@@ -198,10 +198,8 @@
   name: Antix
   lastReleaseYear: 2011
   styles:
-  - Hip Hop
-  - Rap
-  locations:
-  - Fort Worth
+  - Progressive House
+  - Tech House
 - slug: ap
   name: AP
 - slug: ap3x
@@ -750,11 +748,29 @@
   - New Zealand
   links:
     bandcamp: https://diemredux.bandcamp.com
+- slug: dilemma
+  name: Dilemma
+  styles:
+  - Deep
+  - Minimal
+  - Psy Tech
+  - Swamp Tech
+  locations:
+  - Auckland
+  links:
+    soundcloud: https://soundcloud.com/dilemmalive
 - slug: ditto
   name: Ditto
 - slug: dj-hat
   name: DJ Hat
   lastReleaseYear: 2011
+- slug: dj-name
+  name: DJ Name
+  styles:
+  - Deep House
+  - House
+  - Minimal
+  - Tech House
 - slug: dj-simon-dallow
   name: DJ Simon Dallow
   styles:
@@ -786,7 +802,7 @@
   - Electronic
   - Modular
   - Ambient
-  - Dreamn Pop
+  - Dream Pop
   - Experimental
   links:
     bandcamp: https://dreamchambers.bandcamp.com
@@ -1077,6 +1093,20 @@
   - Electro
 - slug: goose
   name: Goose
+  styles:
+  - Chunky
+  - Dub
+  - Dub Techno
+  - Electronica
+  - Industrial Dub
+  - Leftfield
+  - Minimal
+  - Techno
+  - Warehouse
+  locations:
+  - Christchurch
+  links:
+    bandcamp: https://goose-egl.bandcamp.com/
 - slug: gotye
   name: Gotye
   lastReleaseYear: 2006
@@ -1109,6 +1139,17 @@
   - Nz
 - slug: grouch
   name: Grouch
+- slug: groundhog
+  name: Groundhog
+  styles:
+  - Classic House
+  - Deep House
+  locations:
+  - Hamilton
+  - Tauranga
+  links:
+    bandcamp: https://groundhog1.bandcamp.com/
+    soundcloud: https://soundcloud.com/groundhogdj
 - slug: harvo
   name: Harvo
   lastReleaseYear: 2022
@@ -1939,8 +1980,6 @@
   - Progressive Metal
   locations:
   - San Francisco
-- slug: nasty-genuis
-  name: Nasty Genuis
 - slug: nathan-haines
   name: Nathan Haines
   lastReleaseYear: 2025
@@ -2010,6 +2049,16 @@
   - Pop
   locations:
   - New Zealand
+- slug: nourish
+  name: Nourish
+  styles: 
+  - downtempo
+  - trip hop
+  - contemplative
+  - harp
+  links:
+    other: https://twistedfrequency.nz/music/nourish
+    
 - slug: nsu
   name: nsu
 - slug: nuance
@@ -2386,8 +2435,6 @@
   name: Sanoi
   lastReleaseYear: 2026
   styles:
-  - Beats
-  - Brainfeeder
   - Dark Disco
   - Deep House
   - Downtempo
@@ -2717,6 +2764,14 @@
   name: Supergroove
 - slug: swidt
   name: SWIDT
+- slug: swyft
+  name: Swyft
+  styles:
+  - Techno
+  locations:
+  - Christchurch
+  links:
+    bandcamp: https://swyft.bandcamp.com
 - slug: syzygy
   name: Syzygy
   lastReleaseYear: 2010
@@ -2973,6 +3028,18 @@
   styles:
   - Electro
   - Techno
+- slug: ultraviolet
+  name: Ultraviolet
+  styles:
+  - Ambient Techno
+  - Breakbeat
+  - Dub Techno
+  - Minimal
+  locations:
+  - Christchurch
+  links:
+    bandcamp: https://ultraviolet44.bandcamp.com/
+    soundcloud: https://soundcloud.com/uvuvuvuv
 - slug: undertow
   name: Undertow
   lastReleaseYear: 2018
@@ -3083,6 +3150,18 @@
   name: Xtra Joss
 - slug: yaw-boateng
   name: Yaw Boateng
+- slug: yendor
+  name: Yendor
+  styles:
+  - Psy Tech
+  - Swamp Tech
+  - Tech House
+  - Techno
+  - Tekno
+  locations:
+  - Wellington
+  links:
+    bandcamp: https://yendorrr.bandcamp.com
 - slug: yuhei-kubo
   name: Yuhei Kubo
 - slug: zerzilla

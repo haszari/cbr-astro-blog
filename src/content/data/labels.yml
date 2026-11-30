@@ -1,0 +1,77 @@
+- slug: buzzy-point
+  name: Buzzy Point
+  styles:
+  - Ambient
+  - Experimental
+  - Leftfield
+  locations:
+  - Paraparaumu
+  - Wellington
+  links:
+    bandcamp: https://buzzypoint.bandcamp.com/
+    soundcloud: https://soundcloud.com/buzzypoint
+- slug: racquet-club
+  name: Racquet Club
+  locations:
+  - Melbourne
+  - Wellington
+  links:
+    bandcamp: https://rcqt.bandcamp.com
+    residentadvisor: https://ra.co/labels/25136
+- slug: pepper-recs
+  name: Pepper Recs
+  artists:
+  - DJ Name
+  - Chata
+  - Lanky
+  styles:
+  - Deep House
+  - House
+  - Leftfield House
+  locations:
+  - NZ
+  links:
+    bandcamp: https://pepperrecs.bandcamp.com
+    soundcloud: https://soundcloud.com/pepper-recs
+- slug: house-salad
+  name: House Salad
+  styles:
+  - Deep House
+  - Jazz House
+  - Lounge House
+  locations:
+  - Mexico
+  links:
+    soundcloud: https://soundcloud.com/housesaladmusic
+- slug: dance-therapy
+  name: Dance Therapy
+  locations:
+  - NZ
+  styles:
+  - Acid House
+  - Electronica
+  - Minimal
+  - Progressive
+  - Tech House
+  locations:
+  - Wellington
+  links:
+    bandcamp: https://dancetherapyrecords.bandcamp.com/
+- slug: cartoon-beats-reality
+  name: Cartoon Beats Reality
+  locations:
+  - NZ
+  styles:
+  - Electronic
+  - Ambient
+  - Leftfield
+  - Dub Techno
+  - Breakbeat
+  - Dubstep
+  - Tech House
+- slug: loop
+  name: Loop Recordings
+  locations:
+  - NZ
+  links: 
+    soundcloud: https://soundcloud.com/loopcrew
