@@ -254,6 +254,19 @@ blockquote p {
   }
 }
 
+// Text that is only for screen readers (icon-only links need an accessible name).
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 .SocialIcons {
   .Icons {
     display: flex;

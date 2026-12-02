@@ -1,0 +1,46 @@
+---
+import PlatformIcon from './PlatformIcon.astro';
+
+// A row of platform icons, optionally with a heading.
+// Accepts either { platform, url } or legacy { key, url } item shapes.
+
+interface Item {
+	platform?: string;
+	/** Legacy alias for platform. */
+	key?: string;
+	url?: string | null;
+	title?: string;
+}
+
+interface Props {
+	items?: Item[];
+	title?: string;
+	class?: string;
+}
+
+const { items = [], title, class: className } = Astro.props;
+
+const links = items
+	.map(({ platform, key, url, title: itemTitle }) => ({
+		platform: platform ?? key,
+		url,
+		title: itemTitle,
+	}))
+	.filter(
+		(link): link is { platform: string; url: string; title?: string } =>
+			Boolean(link.platform && link.url),
+	);
+---
+
+{
+	links.length > 0 && (
+		<div class:list={['SocialIcons', className]}>
+			{title && <h4>{title}</h4>}
+			<div class="Icons">
+				{links.map((link) => (
+					<PlatformIcon {...link} />
+				))}
+			</div>
+		</div>
+	)
+}

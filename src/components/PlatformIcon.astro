@@ -1,0 +1,48 @@
+---
+// A single social/listen link rendered as one glyph from the fontello icon font
+// (public/fontello/css/fontawesome-musicstores.css, loaded in BaseHead.astro).
+// The `platform` value must match a `.icon-<platform>` class in that stylesheet.
+
+const KNOWN_ICONS = new Set([
+	'beatport',
+	'bluesky',
+	'mastodon',
+	'tiktok',
+	'propel',
+	'residentadvisor',
+	'soundcloud',
+	'facebook',
+	'facebook-squared',
+	'github',
+	'github-circled',
+	'youtube',
+	'instagram',
+	'apple',
+	'google',
+	'spotify',
+	'amazon',
+	'bandcamp',
+]);
+
+interface Props {
+	/** Icon name, e.g. "bandcamp" or "residentadvisor". */
+	platform: string;
+	url: string;
+	/** Tooltip/accessible label. Defaults to "View on <platform>". */
+	title?: string;
+	class?: string;
+}
+
+const { platform, url, title = `View on ${platform}`, class: className } = Astro.props;
+
+if (import.meta.env.DEV && !KNOWN_ICONS.has(platform)) {
+	console.warn(
+		`[PlatformIcon] no fontello glyph for "${platform}" — add one or check the spelling`,
+	);
+}
+---
+
+<a class:list={['PlatformIcon', className]} href={url} title={title}>
+	<span class={`icon-${platform}`} aria-hidden="true"></span>
+	<span class="sr-only">{title}</span>
+</a>

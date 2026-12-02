@@ -9,28 +9,7 @@ colours:
   accentText: "#c9c4b8"
 ---
 
-export const PerformerLinks = ({ items }) => {
-  if (!items?.length) return null;
-
-  return (
-    <div className="SocialIcons">
-      <div className="Icons">
-        {items.map(({ platform, url }) =>
-          url ? (
-            <a
-              key={`${platform}-${url}`}
-              className="PlatformIcon"
-              href={url}
-              title={`View ${platform}`}
-            >
-              <span className={`icon-${platform}`} />
-            </a>
-          ) : null
-        )}
-      </div>
-    </div>
-  );
-};
+import SocialIcons from '../../../../components/SocialIcons.astro';
 
 export const PerformerList = ({ performers }) => (
   <ul>
@@ -46,7 +25,7 @@ export const PerformerList = ({ performers }) => (
           )}
           {links.length > 0 && (
             <span>
-              <PerformerLinks items={links} />
+              <SocialIcons items={links} />
             </span>
           )}
         </span>
