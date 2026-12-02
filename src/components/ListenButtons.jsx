@@ -32,7 +32,7 @@ function ListenButton({ store, url }) {
     labelPrefix = 'Blend at';
   }
 
-  return (<a href={url}>
+  return (<a className="Button" href={url}>
     <span className={`icon-${store}`}></span>
     <label>{labelPrefix} {storeIdToLabel(store)}</label>
   </a>);

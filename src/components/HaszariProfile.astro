@@ -1,6 +1,8 @@
 ---
 import SocialIcons from './SocialIcons.astro';
 
+import { Image as ImageIcon } from '@lucide/astro';
+
 import haszariProfilePic from '../assets/haszari.jpg';
 
 interface Props {
@@ -105,9 +107,10 @@ const social = toLinks(socialPlatforms);
 	<SocialIcons items={social} />
 </div>
 
-<div>
-	<a href="">
-    <label>Art photos</label>
-  </a>
+<div class="Links">
+	<a class="Button" href="https://lab.cartoonbeats.com/photos/">
+		<ImageIcon />
+		<span>Art & photography</span>
+	</a>
 </div>
 

@@ -15,16 +15,7 @@
     font-size: 1em;
   }
 
-  a {
-    color: globals.$linkButtonText;
-    background-color: globals.$linkButton;
-    padding: 0.35em 0.8em 0.4em 0.3em;
-    border-radius: 1em;
-  }
-
-  a span::before {
-    font-size: 110%;
-  }
+  // Pill styling lives in the global `.Button` class (src/styles/index.scss).
 
   // Amazon icon is not properly aligned IMO.
   .icon-amazon {
