@@ -267,6 +267,39 @@ blockquote p {
   border: 0;
 }
 
+// Pill-shaped link/button with an optional leading icon. Works with fontello
+// glyph spans (`<span class="icon-spotify"></span>`) and inline SVG icons
+// (lucide, etc). Layout is flex so the icon is centred against the text and
+// the padding stays visually even whether or not there's an icon.
+.Button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  color: globals.$linkButtonText;
+  background-color: globals.$linkButton;
+  padding: 0.35em 0.8em 0.4em;
+  border-radius: 1em;
+  line-height: 1.2;
+
+  // Fontello glyph. Font size bump matches the previous listen-button look;
+  // the icon font's own right margin is dropped in favour of the flex gap.
+  [class^='icon-']::before {
+    font-size: 110%;
+    margin-right: 0;
+  }
+
+  // Inline SVG icons (lucide), optically matched to the glyph size above.
+  // Slight downward nudge: svg ink is centred on the box, text sits optically
+  // higher.
+  svg {
+    flex: none;
+    width: 1.1em;
+    height: 1.1em;
+    position: relative;
+    top: 1px;
+  }
+}
+
 .SocialIcons {
   .Icons {
     display: flex;
@@ -307,12 +340,13 @@ blockquote p {
 
   .ProfilePic img {
     border-radius: 9999px;
-    width: 200px;
-    height: 200px;
+    width: 160px;
+    height: 160px;
   }
 
   .Links {
-    margin-bottom: 2em;
+    margin-top: 1.6em;
+    margin-bottom: 1.6em;
   }
 
   .Row, .Row-flip {
