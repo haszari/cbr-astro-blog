@@ -1,6 +1,8 @@
 ---
 import SocialIcons from './SocialIcons.astro';
 
+import { Image as ImageIcon } from '@lucide/astro';
+
 import haszariProfilePic from '../assets/haszari.jpg';
 
 interface Props {
@@ -45,66 +47,70 @@ const social = toLinks(socialPlatforms);
 	<img src={haszariProfilePic.src} alt="Haszari" />
 </div>
 <div class="Links">
-	<SocialIcons title="Listen" items={listen} />
+	<SocialIcons items={listen} />
 </div>
 
-<div class="Row-flip">
-	<div class="Media">
-		<iframe
-			loading="lazy"
-			height="314"
-			width="400"
-			scrolling="no"
-			frameborder="no"
-			src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1672812102&amp;color=%230c0404&amp;auto_play=true&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=true"></iframe>
-	</div>
-	<div class="Copy">
-		<p>
-			My sets weave through minimal, techno, and house – eclectic with a consistent
-			groove. Never too serious to get down.
-		</p>
-	</div>
+<div>
+	<h4>Production - dancefloor</h4>
+	<iframe
+		loading="lazy"
+		height="340"
+		width="100%"
+		scrolling="no"
+		frameborder="no"
+		src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A15647&color=%238a0021&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+	></iframe>
 </div>
 
-<div class="Row">
-	<div class="Media">
-		<iframe
-			width="100%"
-			height="352"
-			src="https://open.spotify.com/embed/playlist/0hGwn4tIEtJXtzLF9Uihy5?utm_source=generator"
-			frameborder="0"
-			allowfullscreen=""
-			allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-			loading="lazy"></iframe>
-	</div>
-	<div class="Copy">
-		<p>My original music is all about the space between sounds.</p>
-		<p>You might classify it as tech-house, dub, ambient or breakbeat.</p>
-	</div>
+<div>
+	<h4>DJ sets</h4>
+	<iframe
+		loading="lazy"
+		height="340"
+		width="100%"
+		scrolling="no"
+		frameborder="no"
+		src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1672812102&color=%23172815&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+	></iframe>
+</div>
+
+
+<div>
+	<h4>Production - ambient & leftfield</h4>
+	<iframe
+		loading="lazy"
+		height="340"
+		width="100%"
+		scrolling="no"
+		frameborder="no"
+		src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2336115819&color=%2322ffc2&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+	></iframe>
+</div>
+
+
+
+<div>
+	<h4>Live performance</h4>
+	<iframe 
+		width="560" 
+		height="315" 
+		src="https://www.youtube.com/embed/hnVit1kh8Ig?si=Rhz5SU8_N4Em9Pj1" 
+		title="YouTube video player" 
+		frameborder="0" 
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+		referrerpolicy="strict-origin-when-cross-origin" 
+		allowfullscreen
+	></iframe>
 </div>
 
 <div class="Links">
-	<SocialIcons title="Follow" items={social} />
+	<SocialIcons items={social} />
 </div>
 
-<div class="Row-flip">
-	<div class="Media YouTube">
-		<iframe
-			width="480"
-			src="https://www.youtube.com/embed/hnVit1kh8Ig?si=3DvLcoHADm1aEj9t"
-			title="YouTube video player"
-			frameborder="0"
-			allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-			referrerpolicy="strict-origin-when-cross-origin"
-			allowfullscreen></iframe>
-	</div>
-	<div class="Copy">
-		<p>I’m obsessed with the challenge of playing electronic music live.</p>
-	</div>
+<div class="Links">
+	<a class="Button" href="https://lab.cartoonbeats.com/photos/">
+		<ImageIcon />
+		<span>Art & photography</span>
+	</a>
 </div>
 
-<div class="Row center">
-	<p>
-		I release interesting music by my friends on <a href="/">Cartoon Beats Reality</a>.
-	</p>
-</div>
